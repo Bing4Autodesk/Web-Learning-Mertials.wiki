@@ -10,6 +10,40 @@
 1. Install necessary dependent tools: `npm install -g grunt-cli bower yo generator-karma generator-angular`;
 2. Create one new web app: `yo angular core`.
 
-### Manage necessary dependent library(jQuery):
+### Manage necessary dependent library(jQuery) by Bower:
 1. Install dependent library: `Bower install jQuery --save`;
-2. Uninstall dependent library: `Bower uninstall jQuery --save`;
+2. Install specified version library: `Bower install jQuery#1.7.2 --save` ;
+3. Update specified library: `Bower update jQuery --save` ;
+4. Uninstall dependent library: `Bower uninstall jQuery --save`;
+5. Check dependent libraries: `Bower list`;
+6. Check information of dependent library: `Bower lookup jQuery or Bower info jQuery#<version>` ;
+7. Publish our own library package:
+   * We should make our library package managed by git;
+   * Create our own component.json(similar to package.json) in the root directory of our repository;
+   * For example(jQuery.Message):
+     component.json as following:
+     `{`
+	`"name": "jQuery.Message",`
+	`"version": "1.0.0",`
+	`"main": [`
+		`"./lib/jQuery.Message-min.js",`
+		`"./lib/jQuery.Message.js"`
+	`],`
+	`"dependencies": {},`
+	`"readmeFilename": "README.md",`
+	`"_id": "jQuery.Message@1.0.0",`
+	`"description": "Web message dialog implementation by jQuery.Message.js",`
+	`"repository": {`
+		`"type": "git", www.2cto.com`
+		`"url": "git://github.com/Bing4Autodesk/jQuery.Message.git"`
+	`}`
+    `}`
+
+    dependencies section:
+    `"devDependencies": {`
+	`"jQuery": "2.0.1"`
+     `}`
+    * Push component.json to git repository;
+    * Register this component: 
+      `Bower register jQuery.Message git://github.com/Bing4Autodesk/jQuery.Message.git` ;
+    * We can use Bower to manage this self-defined library.
