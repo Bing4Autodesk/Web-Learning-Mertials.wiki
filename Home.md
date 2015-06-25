@@ -48,5 +48,4 @@
       `Bower register jQuery.Message git://github.com/Bing4Autodesk/jQuery.Message.git` ;
     * We can use Bower to manage this self-defined library.
 8. Modify the directory of dependent libraries:
-   We can update the .bowerrc file to specify the path of dependent libraries, for example we can use app/libs  
-   instead of bower_components to make the dependent libraries recorded in bower.json be downloaded into app/libs.
+   We can update the .bowerrc file to specify the path of dependent libraries, for example we can use app/libs instead of bower_components to make the dependent libraries recorded in bower.json be downloaded into app/libs.
