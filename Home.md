@@ -51,6 +51,17 @@
    We can update the .bowerrc file to specify the path of dependent libraries, for example we can use app/libs instead of bower_components to make the dependent libraries recorded in bower.json be downloaded into app/libs.
 
 ### Manage necessary dependent library(back-end) By Npm:
-* We often use Npm install some dependent libraries(the run-time of these libraries is Nodejs) and install some necessary project building tools such as Bower;
-* The necessary dependent libraries are recorded in package.json;
-
+1. We often use Npm install some dependent libraries(the run-time of these libraries is Nodejs) and install some necessary project building tools such as Bower;
+2. The necessary dependent libraries are recorded in package.json;
+3. Frequently used commands of Npm:
+   * Install dependent package: `npm install <name>` ;
+   * Install global dependent package: `npm install <name> -g` ;
+   * Install dependent package and save it into package.json: `npm install <name> --save` ;
+   * Install all dependent packages saved in package.json: `npm install` ;
+   * Create an initialize package.json: `npm init` ;
+   * Remove specified package: `npm remove <name>` ;
+   * Update specified package: `npm update <name>` ;
+   * List information of all installed dependent package: `npm ls` ;
+   * Check the installation path of current dependent packages: `npm root` ;
+   * Check the installation path of global dependent packages: `npm root -g` ;
+   * Help command: `npm help <command name>` .
