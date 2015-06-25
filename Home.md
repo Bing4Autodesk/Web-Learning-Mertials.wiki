@@ -1,6 +1,6 @@
 ## Generator web project by Yeoman
 
-### Yeoman contain 3 parts(Yo + Bower + Grunt):
+### Yeoman contain 3 parts(Yo + Bower + Grunt + Npm):
 1. Yo: we often use it to generate one initial project. It can create one web app, generate controller(view, module and so on) initialize directive for project;
 2. Bower: we use it to manage javascript dependencies. It can download some dependent libraries from network and install them into corresponding directory folder. Of course, It can also uninstall dependent libraries from current project;
 3. Grunt: we use it to preview, test and build current project;
@@ -10,7 +10,7 @@
 1. Install necessary dependent tools: `npm install -g grunt-cli bower yo generator-karma generator-angular`;
 2. Create one new web app: `yo angular core`.
 
-### Manage necessary dependent library(jQuery) by Bower:
+### Manage necessary dependent library(font-end) by Bower:
 1. Install dependent library: `Bower install jQuery --save`;
 2. Install specified version library: `Bower install jQuery#1.7.2 --save` ;
 3. Update specified library: `Bower update jQuery --save` ;
@@ -49,3 +49,8 @@
     * We can use Bower to manage this self-defined library.
 8. Modify the directory of dependent libraries:
    We can update the .bowerrc file to specify the path of dependent libraries, for example we can use app/libs instead of bower_components to make the dependent libraries recorded in bower.json be downloaded into app/libs.
+
+### Manage necessary dependent library(back-end) By Npm:
+* We often use Npm install some dependent libraries(the run-time of these libraries is Nodejs) and install some necessary project building tools such as Bower;
+* The necessary dependent libraries are recorded in package.json;
+
